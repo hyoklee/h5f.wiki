@@ -6,6 +6,18 @@ Welcome to the h5f wiki!
 
 # User Guide
 
+## Usage
+
+```
+h5f in.h5 out.ffs
+h5f in.h5 out.ext4
+h5f in.h5 out.qcow2
+h5f in.h5 out.vmdk
+```
+
+Vice versa.
+
+## Raw
   Create an image file. This will become the new HDF5 file that has datasets, attributes, and groups.
 
 ```
