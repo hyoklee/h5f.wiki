@@ -2,7 +2,7 @@ Welcome to the h5f wiki!
 
 # About
 
-  h5f uses file system (e.g., fuse or ffs ) directly store data.
+  h5f uses file system (e.g., fuse or ffs ) directly to store data.
 
 # User Guide
 
